@@ -9,6 +9,7 @@
 | Have I Been Pwned | https://haveibeenpwned.com | 
 | Hunter | https://hunter.io | 
 | Hudson Rock | https://www.hudsonrock.com/threat-intelligence-cybercrime-tools |
+| Dark Radar | https://investigation.darkradar.com/investigate |
 | Intelx | https://intelx.io |
 | LeakCheck | https://leakcheck.io |
 | Leak - Lookup | https://leak-lookup.com |
