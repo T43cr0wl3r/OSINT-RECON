@@ -4,5 +4,5 @@
 | Osint Industries | https://www.osint.industries/ |
 | Pipl | https://pipl.com/ | 
 | Usersearch.ai | https://usersearch.ai |
-| Usersearch.org | https://usersearch.org/ | 
+| UserSearch.com | https://usersearch.com/ | 
 | WhatsMyName | https://whatsmyname.app/ |
